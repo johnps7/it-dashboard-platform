@@ -25,7 +25,7 @@ onMounted(() => {
 </script>
 
 <template>
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-8">
         <div class="bg-white p-4 rounded-lg shadow-sm border border-gray-200 flex items-center gap-4">
             <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-xl">
                 <i class="pi pi-desktop"></i>
@@ -64,7 +64,7 @@ onMounted(() => {
         </div>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
             <h3 class="font-bold text-gray-700 mb-4">Estado del Parque</h3>
             <div class="flex justify-center h-64">

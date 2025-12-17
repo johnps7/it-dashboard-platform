@@ -50,7 +50,7 @@ const getSeverity = (status) => {
         <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 mb-6">
             <h3 class="font-bold text-gray-800 mb-4 text-base border-b border-gray-100 pb-2">Buscador</h3>
             
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 mb-6">
                 <div class="flex flex-col gap-2">
                     <label class="text-xs font-bold text-gray-600">ID / Etiqueta</label>
                     <InputText class="w-full p-inputtext-sm" placeholder="" />
@@ -96,7 +96,7 @@ const getSeverity = (status) => {
             </div>
         </div>
 
-        <div class="bg-white p-0 rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+        <div class="bg-white p-0 rounded-lg shadow-sm border border-gray-200 overflow-hidden overflow-x-auto">
              <div class="p-4 border-b border-gray-100">
                 <h3 class="font-bold text-gray-800 text-base">Resultados de la búsqueda</h3>
             </div>
